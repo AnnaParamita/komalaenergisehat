@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PT Komala Energi Sehat</title>
+<meta name="description" content="PT Komala Energi Sehat: konsultasi manajemen dan bisnis, bimbingan dan konseling, serta pelatihan kerja.">
+<style>
+:root{--bg:#f6f4ee;--ink:#1d2b25;--mut:#5d6b64;--g:#2f6b4f;--g2:#e3eee7;--card:#fff;--ac:#c58a2b;--line:#dfe3dc}
+@media (prefers-color-scheme:dark){:root{--bg:#121a16;--ink:#eef2ee;--mut:#a3b1a8;--g:#7cc8a0;--g2:#1c2a23;--card:#18231d;--ac:#e0a94e;--line:#2a3a31}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
+.nav{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.logo{font-weight:700;letter-spacing:.2px;color:var(--g);text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo img{width:34px;height:34px;display:block}.logo i{width:26px;height:26px;border-radius:50% 50% 50% 8%;background:linear-gradient(135deg,var(--g),var(--ac));display:inline-block}
+nav a{color:var(--ink);text-decoration:none;margin-left:18px;font-size:15px}
+nav a:hover{color:var(--g)}
+.lang{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:5px 12px;font-size:13px;cursor:pointer;margin-left:18px}
+.hero{padding:64px 0 60px;background:radial-gradient(900px 380px at 85% -10%,var(--g2),transparent)}
+.hgrid{display:grid;grid-template-columns:1.05fr 1fr;gap:44px;align-items:center}
+.hero h1{font-size:clamp(30px,4.6vw,48px);line-height:1.12;margin:0 0 18px}
+.hero p{font-size:18px;color:var(--mut);margin:0 0 28px}
+.himg{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:22px;box-shadow:0 18px 50px rgba(20,40,30,.18)}
+@media(max-width:820px){.hgrid{grid-template-columns:1fr;gap:28px}}
+.btn{display:inline-block;background:var(--g);color:#fff;padding:13px 26px;border-radius:999px;text-decoration:none;font-weight:600}
+@media (prefers-color-scheme:dark){.btn{color:#0f1814}}
+section{padding:64px 0}
+h2{font-size:clamp(26px,3.6vw,34px);margin:0 0 10px}
+.sub{color:var(--mut);max-width:640px;margin:0 0 34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.card{padding:0;overflow:hidden}.card img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}.card .b{padding:22px 24px 26px}
+.card ul{margin:10px 0 0;padding-left:18px;color:var(--mut);font-size:15px}
+.card h3{margin:0 0 8px;font-size:19px}.card p{margin:0;color:var(--mut);font-size:15px}
+.alt{background:var(--g2)}
+.about{display:grid;grid-template-columns:1.2fr 1fr;gap:34px;align-items:start}
+@media(max-width:760px){.about{grid-template-columns:1fr}nav a.h{display:none}}
+.facts{list-style:none;margin:0;padding:0}
+.facts li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:14px}
+.facts li span:first-child{color:var(--mut)}
+.contact{text-align:center}
+.form{max-width:560px;margin:0 auto;text-align:left;display:grid;gap:14px}
+.form label{font-size:14px;color:var(--mut);display:grid;gap:6px}
+.form input,.form textarea{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;width:100%}
+.form input:focus,.form textarea:focus{outline:2px solid var(--g);outline-offset:1px}
+.form textarea{min-height:130px;resize:vertical}
+.form button{border:0;cursor:pointer;font:inherit}
+.form button[disabled]{opacity:.6;cursor:default}
+.hp{position:absolute;left:-9999px;opacity:0;height:0;overflow:hidden}
+.cred{padding:64px 0}.cl{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:12px;max-width:760px}
+.cl li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.cl span{color:var(--mut)}.cl b{font-variant-numeric:tabular-nums;word-break:break-all}
+#msg{min-height:24px;text-align:center;font-weight:600;margin:6px 0 0}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mut);font-size:14px;text-align:center}
+</style>
+<link rel="icon" type="image/svg+xml" href="img/logo.svg">
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#top"><img src="img/logo.svg" alt="" width="34" height="34">Komala Energi Sehat</a>
+<nav><a class="h" href="#layanan" data-t="n1">Layanan</a><a class="h" href="#tentang" data-t="n2">Tentang</a><a href="#kontak" data-t="n3">Kontak</a><button class="lang" id="lang" aria-label="Language">EN</button></nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap hgrid">
+<div>
+<h1 data-t="h1">Konsultasi, bimbingan, dan pelatihan untuk tumbuh lebih sehat.</h1>
+<p data-t="h2">PT Komala Energi Sehat mendampingi individu, organisasi, dan usaha melalui konsultasi manajemen dan bisnis, bimbingan dan konseling, serta pelatihan kerja.</p>
+<a class="btn" href="#kontak" data-t="cta">Hubungi Kami</a>
+</div>
+<img class="himg" src="img/hero.jpg" alt="Peserta belajar bersama dalam sesi pendampingan" width="1056" height="816">
+</div></div>
+
+<section id="layanan"><div class="wrap">
+<h2 data-t="s1">Layanan</h2>
+<p class="sub" data-t="s1d">Pendampingan yang praktis dan terarah, disesuaikan dengan kebutuhan Anda.</p>
+<div class="grid">
+<div class="card"><img src="img/konsultasi.jpg" alt="Sesi konsultasi bisnis" loading="lazy" width="1056" height="816"><div class="b"><h3 data-t="c1">Konsultasi Manajemen</h3><p data-t="c1d">Nasihat dan bimbingan usaha, serta penataan organisasi dan manajemen, termasuk praktik SDM.</p></div></div>
+<div class="card"><img src="img/konseling.jpg" alt="Sesi bimbingan dan konseling" loading="lazy" width="1056" height="816"><div class="b"><h3 data-t="c2">Bimbingan Belajar dan Konseling</h3><p data-t="c2d">Pendampingan belajar dan konseling yang suportif, mencakup pendidikan konsultan psikologi dan pengembangan SDM.</p></div></div>
+<div class="card"><img src="img/pelatihan.jpg" alt="Kelas pelatihan kerja" loading="lazy" width="1056" height="816"><div class="b"><h3 data-t="c3">Pelatihan Kerja</h3><p data-t="c3d">Pelatihan untuk individu dan tim, antara lain:</p><ul><li data-t="c3a">Pengembangan diri</li><li data-t="c3b">Teknologi informasi dan komunikasi untuk perusahaan</li><li data-t="c3c">Industri kreatif</li></ul></div></div>
+</div></div></section>
+
+<section class="cred" id="legalitas"><div class="wrap">
+<h2 data-t="k1">Kredensial Tenaga Ahli</h2>
+<p class="sub" data-t="k1d">Layanan psikologi kami didampingi psikolog terdaftar dan bersertifikat.</p>
+<ul class="cl">
+<li><span data-t="k2">Surat Tanda Registrasi Psikolog (HIMPSI)</span><b>STR20050071-2026-2002</b></li>
+<li><span data-t="k3">Registrasi Psikolog Klinis (Konsil Kesehatan Indonesia)</span><b>MT00001605076499</b></li>
+<li><span data-t="k4">Nomor Anggota HIMPSI</span><b>20050071</b></li>
+<li><span data-t="k5">Nomor Sertifikat Sebutan Psikolog</span><b>0100040259</b></li>
+<li><span data-t="k9">Pengukuhan Psikolog Klinis (IPK Indonesia), No. eSertifikat</span><b>ESPPK.T.2454616</b></li>
+<li><span data-t="k10">Nomor Induk Anggota IPK Indonesia (NIA)</span><b>23 01 4616</b></li>
+<li><span data-t="k7">Surat Izin Praktik Psikologi (SIPP), No. Sertifikat</span><b>2387-18-1-1</b></li>
+<li><span data-t="k8">SIPP, No. Seri</span><b>08345-01</b></li>
+<li><span data-t="k6">Certified Hypnotherapist (CHt), IBH</span></li>
+</ul></div></section>
+
+<section id="tentang" class="alt"><div class="wrap about">
+<div><h2 data-t="s2">Tentang Kami</h2>
+<p data-t="a1">PT Komala Energi Sehat adalah perseroan perorangan yang berdiri di Jakarta. Kami percaya bahwa orang dan organisasi yang sehat tumbuh dari pendampingan yang tepat: mendengarkan dulu, lalu membantu menemukan langkah yang bisa dijalankan.</p>
+<p data-t="a2">Kegiatan kami mencakup konsultasi, bimbingan, dan pelatihan, dengan pendekatan yang hangat, jelas, dan berorientasi pada hasil.</p></div>
+<ul class="facts">
+<li><span data-t="f1">Nama</span><span>PT Komala Energi Sehat</span></li>
+<li><span data-t="f2">Bentuk</span><span data-t="f2v">Perseroan Perorangan</span></li>
+<li><span data-t="f3">Berdiri</span><span>2026</span></li>
+<li><span data-t="f4">Bidang</span><span data-t="f4v">Konsultasi, bimbingan, pelatihan</span></li>
+</ul></div></section>
+
+<section id="kontak"><div class="wrap contact">
+<h2 data-t="s3">Kontak</h2>
+<p class="sub" style="margin-inline:auto" data-t="s3d">Ceritakan kebutuhan Anda. Kami akan membalas melalui email.</p>
+<form class="form" id="cf" novalidate>
+<label><span data-t="l1">Nama</span><input name="nama" required maxlength="120" autocomplete="name"></label>
+<label><span data-t="l2">Email</span><input name="email" type="email" required maxlength="160" autocomplete="email"></label>
+<label><span data-t="l3">Pesan</span><textarea name="pesan" required maxlength="3000"></textarea></label>
+<div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+<button class="btn" type="submit" id="sb" data-t="send">Kirim Pesan</button>
+<p id="msg" role="status"></p>
+</form>
+</div></section>
+</main>
+<footer><div class="wrap">&copy; 2026 PT Komala Energi Sehat</div></footer>
+
+<script>
+var T={id:{k1:"Kredensial Tenaga Ahli",k1d:"Layanan psikologi kami didampingi psikolog terdaftar dan bersertifikat.",k2:"Surat Tanda Registrasi Psikolog (HIMPSI)",k3:"Registrasi Psikolog Klinis (Konsil Kesehatan Indonesia)",k4:"Nomor Anggota HIMPSI",k5:"Nomor Sertifikat Sebutan Psikolog",k6:"Certified Hypnotherapist (CHt), IBH",k9:"Pengukuhan Psikolog Klinis (IPK Indonesia), No. eSertifikat",k10:"Nomor Induk Anggota IPK Indonesia (NIA)",k7:"Surat Izin Praktik Psikologi (SIPP), No. Sertifikat",k8:"SIPP, No. Seri",n1:"Layanan",n2:"Tentang",n3:"Kontak",h1:"Konsultasi, bimbingan, dan pelatihan untuk tumbuh lebih sehat.",h2:"PT Komala Energi Sehat mendampingi individu, organisasi, dan usaha melalui konsultasi manajemen dan bisnis, bimbingan dan konseling, serta pelatihan kerja.",cta:"Hubungi Kami",s1:"Layanan",s1d:"Pendampingan yang praktis dan terarah, disesuaikan dengan kebutuhan Anda.",c1:"Konsultasi Manajemen",c1d:"Nasihat dan bimbingan usaha, serta penataan organisasi dan manajemen, termasuk praktik SDM.",c2:"Bimbingan Belajar dan Konseling",c2d:"Pendampingan belajar dan konseling yang suportif, mencakup pendidikan konsultan psikologi dan pengembangan SDM.",c3:"Pelatihan Kerja",c3d:"Pelatihan untuk individu dan tim, antara lain:",c3a:"Pengembangan diri",c3b:"Teknologi informasi dan komunikasi untuk perusahaan",c3c:"Industri kreatif",s2:"Tentang Kami",a1:"PT Komala Energi Sehat adalah perseroan perorangan yang berdiri di Jakarta. Kami percaya bahwa orang dan organisasi yang sehat tumbuh dari pendampingan yang tepat: mendengarkan dulu, lalu membantu menemukan langkah yang bisa dijalankan.",a2:"Kegiatan kami mencakup konsultasi, bimbingan, dan pelatihan, dengan pendekatan yang hangat, jelas, dan berorientasi pada hasil.",f1:"Nama",f2:"Bentuk",f2v:"Perseroan Perorangan",f3:"Berdiri",f4:"Bidang",f4v:"Konsultasi, bimbingan, pelatihan",s3:"Kontak",s3d:"Ceritakan kebutuhan Anda. Kami akan membalas melalui email.",l1:"Nama",l2:"Email",l3:"Pesan",send:"Kirim Pesan",ok:"Terima kasih, pesan Anda sudah terkirim. Kami akan membalas melalui email.",err:"Pesan belum terkirim. Mohon coba lagi sebentar lagi.",inv:"Mohon isi nama, email yang benar, dan pesan.",sending:"Mengirim..."},
+en:{k1:"Expert Credentials",k1d:"Our psychology services are supported by a registered, certified psychologist.",k2:"Psychologist Certificate of Registration (HIMPSI)",k3:"Clinical Psychologist Registration (Indonesian Health Council)",k4:"HIMPSI Member Number",k5:"Psychologist Title Certificate Number",k6:"Certified Hypnotherapist (CHt), IBH",k9:"Clinical Psychologist Confirmation (Indonesian Clinical Psychologists Association), e-Certificate No.",k10:"IPK Indonesia Member ID (NIA)",k7:"Surat Izin Praktik Psikologi (SIPP), No. Sertifikat",k8:"SIPP, No. Seri",n1:"Services",n2:"About",n3:"Contact",h1:"Consulting, guidance and training to help you grow healthier.",h2:"PT Komala Energi Sehat supports individuals, organizations and businesses through management and business consulting, tutoring and counseling, and job training.",cta:"Contact Us",s1:"Services",s1d:"Practical, focused support tailored to your needs.",c1:"Management Consulting",c1d:"Business advice and guidance, plus support on organization and management issues, including HR practice.",c2:"Tutoring and Counseling",c2d:"Supportive learning guidance and counseling, including psychology consultant education and human resource development.",c3:"Job Training",c3d:"Training for individuals and teams, including:",c3a:"Personal development",c3b:"Information and communication technology for companies",c3c:"Creative industries",s2:"About Us",a1:"PT Komala Energi Sehat is a sole-proprietor company (perseroan perorangan) based in Jakarta. We believe healthy people and organizations grow from the right support: listening first, then helping find steps that can actually be taken.",a2:"Our work covers consulting, guidance and training, with an approach that is warm, clear and results-oriented.",f1:"Name",f2:"Form",f2v:"Sole-proprietor company",f3:"Founded",f4:"Focus",f4v:"Consulting, guidance, training",s3:"Contact",s3d:"Tell us what you need. We will reply by email.",l1:"Name",l2:"Email",l3:"Message",send:"Send Message",ok:"Thank you, your message has been sent. We will reply by email.",err:"Your message could not be sent. Please try again shortly.",inv:"Please enter your name, a valid email and a message.",sending:"Sending..."}};
+var L=(navigator.language||"id").toLowerCase().indexOf("id")===0?"id":"en";
+try{var s=localStorage.getItem("l");if(s)L=s}catch(e){}
+function apply(){document.documentElement.lang=L;document.querySelectorAll("[data-t]").forEach(function(e){var v=T[L][e.getAttribute("data-t")];if(v)e.textContent=v});document.getElementById("lang").textContent=L==="id"?"EN":"ID"}
+document.getElementById("lang").onclick=function(){L=L==="id"?"en":"id";try{localStorage.setItem("l",L)}catch(e){}apply()};
+apply();
+var ENDPOINT="https://script.google.com/macros/s/AKfycbzzaaz55rF0s-VhNZIDubVmqCwzfriTWs5nuy90DGiFC5rhZFbt5LeXSgOUWENewwxqTA/exec";
+var cf=document.getElementById("cf"),msg=document.getElementById("msg"),sb=document.getElementById("sb");
+cf.addEventListener("submit",function(ev){ev.preventDefault();
+var d=new FormData(cf),n=(d.get("nama")||"").trim(),m=(d.get("email")||"").trim(),p=(d.get("pesan")||"").trim();
+msg.style.color="";
+if(!n||!p||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){msg.textContent=T[L].inv;msg.style.color="#b3261e";return}
+if(d.get("website")){msg.textContent=T[L].ok;cf.reset();return}
+sb.disabled=true;msg.textContent=T[L].sending;
+fetch(ENDPOINT,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({nama:n,email:m,pesan:p,lang:L})})
+.then(function(){msg.textContent=T[L].ok;msg.style.color="var(--g)";cf.reset()})
+.catch(function(){msg.textContent=T[L].err;msg.style.color="#b3261e"})
+.finally(function(){sb.disabled=false});
+});
+</script>
+</body>
+</html>

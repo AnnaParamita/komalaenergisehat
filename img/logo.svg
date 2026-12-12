@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Komala Energi Sehat">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2d6a4f"/><stop offset="1" stop-color="#c9a227"/></linearGradient></defs>
+<rect width="64" height="64" rx="16" fill="url(#g)"/>
+<circle cx="32" cy="18" r="6" fill="#fff"/>
+<path d="M32 56V34" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M32 36C32 26 24 21 14 22c0 10 7 16 18 14z" fill="#fff" fill-opacity=".95"/>
+<path d="M32 36c0-10 8-15 18-14 0 10-7 16-18 14z" fill="#fff" fill-opacity=".75"/>
+</svg>
